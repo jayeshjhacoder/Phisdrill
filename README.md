@@ -137,10 +137,6 @@ Phish Drill is an educational simulator. All senders, brands and scenarios are f
 
 Ideas and new practice emails are welcome. Open an issue or a pull request.
 
-## 📄 License
-
-_Add a license of your choice (e.g. MIT) and a `LICENSE` file._
-
 ---
 
 Made with ☕ by **<your name>**
